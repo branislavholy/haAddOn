@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.28](https://github.com/branislavholy/haAddOn/compare/v1.8.27...v1.8.28) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/eclipse/paho.mqtt.golang to v1.5.2 ([0fdf275](https://github.com/branislavholy/haAddOn/commit/0fdf275bf26d526bb3acb47daa227baad3b739fc))
+
 ## [1.8.27](https://github.com/branislavholy/haAddOn/compare/v1.8.26...v1.8.27) (2026-12-06)
 
 
