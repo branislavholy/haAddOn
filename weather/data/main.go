@@ -39,7 +39,7 @@ var currentLogLevelPriority int
 
 // define default variables
 var (
-	version = "1.8.27" // x-release-please-version
+	version = "1.8.28" // x-release-please-version
 	// Define by GoReleaser
 	date   = "unknown"
 	commit = "none"
