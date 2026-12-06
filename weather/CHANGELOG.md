@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.27](https://github.com/branislavholy/haAddOn/compare/v1.8.26...v1.8.27) (2026-12-06)
+
+
+### Bug Fixes
+
+* revert changes ([cca8f2a](https://github.com/branislavholy/haAddOn/commit/cca8f2a73fd8ef8315f7f18669ffa1f1091ee109))
+
 ## [1.8.26](https://github.com/branislavholy/haAddOn/compare/v1.8.25...v1.8.26) (2026-11-26)
 
 
