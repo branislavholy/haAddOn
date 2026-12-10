@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/bcicen/go-units v1.0.5
 	github.com/eclipse/paho.mqtt.golang v1.5.2
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require (
