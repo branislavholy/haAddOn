@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.29](https://github.com/branislavholy/haAddOn/compare/v1.8.28...v1.8.29) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update home-assistant-base-images ([42b4fc6](https://github.com/branislavholy/haAddOn/commit/42b4fc6bb1870b8b7029e25dd7196fac06dbefc8))
+
 ## [1.8.28](https://github.com/branislavholy/haAddOn/compare/v1.8.27...v1.8.28) (2026-12-06)
 
 
